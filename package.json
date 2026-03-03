@@ -1,0 +1,28 @@
+{
+  "name": "atividade-2-ppi-renato",
+  "version": "1.0.0",
+  "description": "atividaderenato2nova",
+  "keywords": [
+    "POST",
+    "HTTP"
+  ],
+  "homepage": "https://github.com/rafaelcerazi251-cmyk/atividade-2-ppi-renato#readme",
+  "bugs": {
+    "url": "https://github.com/rafaelcerazi251-cmyk/atividade-2-ppi-renato/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafaelcerazi251-cmyk/atividade-2-ppi-renato.git"
+  },
+  "license": "ISC",
+  "author": "rafaelantoniocerazi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
